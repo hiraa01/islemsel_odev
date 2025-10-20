@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  tsp-genetic:
+    build: .
+    container_name: tsp-genetic-app
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python tsp_genetic.py
